@@ -1,5 +1,6 @@
 # bathaylaramcharan
 My GitHub profile README
+
 Hi there 👋, I'm Ram charan
 
 I'm a Computer Science student passionate about problem-solving, Data Structures & Algorithms, and software development.
@@ -10,5 +11,5 @@ I'm a Computer Science student passionate about problem-solving, Data Structures
 
 🛠️ Tech Stack & Tools
 
-• Languages: C++, Python
+• Languages: C++, Python,html,css
 • Tools: Git, GitHub, VS Code
