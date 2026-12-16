@@ -1,7 +1,7 @@
 # bathaylaramcharan
 My GitHub profile README
 
-Hi there 👋, I'm Ram charan
+Hi there 👋, I'm  Bathyala Ram charan
 
 I'm a Computer Science student passionate about problem-solving, Data Structures & Algorithms, and software development.
 • 🌱 Currently practicing: C++, Python, and DSA
